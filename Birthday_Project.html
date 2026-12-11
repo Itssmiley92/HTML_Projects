@@ -1,24 +1,32 @@
 <html>
     <head>
         <style>
-            /* Style for the main parts of the website */
+            /* Style for the main parts of the page */
             h1 {
                 text-align: center;
             }
-            p {
+            p.message {
                 text-align: center;
+            }
+            p.footer {
+                text-align: center;
+                text-align: bottom;
             }
             div {
                 text-align: center;
             }
             button {
                 text-align: center;
+                margin: 20px auto;
             }
             a {
                 text-align: center;
             }
             body {
                 background-color: pink;
+            }
+            div.hiddenText {
+                margin-top: 10px auto;
             }
         </style>
         <title>
@@ -29,17 +37,24 @@
         <h1>
             Happy Birthday Mom!
         </h1>
-        <p>
+        <p class="message">
             Click this button for a suprise!
         </p>
-        <div>
+        <div class="hiddenText">
             <button onclick="toggleText()">
                 Click me!
             </button>
-            <p id="myMessage" style="display:none;">
+            <a id="myImage" style="display:none;">
+                <img src="https://t3.ftcdn.net/jpg/04/29/82/96/360_F_429829690_ftoNnYe5r5dk3f8hcGnZnCOSDiiSc5f7.jpg" alt=" Image" style="width: 1000px;height:300px;">
+            </a>
+                        <p id="myMessage" style="display:none;">
                 I love you Mom I hope you had a wonderful day! <br> You are the best mom in the whole world and <br> I am so grateful to have you as my mom!
             </p>
-            <script>
+        </div>
+        <p class="footer">
+            Made with love from your son, <br> <strong>Nolan</strong>
+        </p>
+        <script>
                 function toggleText() {
                     var message = document.getElementById("myMessage");
                     var image = document.getElementById("myImage");
@@ -54,10 +69,6 @@
                         image.style.display = "none";
                     }
                 }
-            </script>
-            <a id="myImage" style="display:none;">
-                <img src="https://t3.ftcdn.net/jpg/04/29/82/96/360_F_429829690_ftoNnYe5r5dk3f8hcGnZnCOSDiiSc5f7.jpg" alt=" Image" style="width: 1000px;height:300px;">
-            </a>
-        </div>
+        </script>
     </body>
 </html>
